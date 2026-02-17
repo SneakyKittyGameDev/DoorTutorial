@@ -1,0 +1,22 @@
+Part 1:
+	Basic interaction. Press F, perform trace, return what was hit.
+	Make BP_Door class with ToggleDoor function.
+	Call ToggleDoor from interaction.
+	Snap door open and closed.
+	Create and change to a interface instead of calling ToggleDoor to make interactions generic and explain why.
+
+Part 2:
+	Replicate this door being open/closed via multicast.
+	Discuss why a multicast is not appropriate for this use case.
+	Change to use OnRep instead.
+
+Part 3:
+	Interpolate the door opening/closing.
+	Expose interpolation settings per instance.
+
+Part 4:
+	Rewrite this logic in C++.
+
+Part 5:
+	Setup using the push model for replicating the door state and explain the purpose/reason behind it.
+	Look into the net update frequency and dormancy to see how we can optimize the door replication.
